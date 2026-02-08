@@ -1,0 +1,6 @@
+[project]
+name = "smart-animal-registry"
+version = "1.0.0"
+description = "Advanced Python OOP project demonstrating abstraction, inheritance, and polymorphism"
+authors = [{ name = "Your Name" }]
+requires-python = ">=3.10"
